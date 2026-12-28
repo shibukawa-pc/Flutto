@@ -6,11 +6,13 @@
 
 Windows 向けのタブ型ファイルマネージャーです。フォルダやファイルにマウスを合わせると、今の場所を開いたまま中身を確認できます。
 
+[公式サイト](https://flutto.shibukawa-pc.com/) · [マニュアル](https://flutto.shibukawa-pc.com/manual/)
+
 ## ダウンロード · Windows x64
 
 **[↓ インストーラー版をダウンロード](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.0/flutto-0.9.0-setup.exe)**　0.9.0 · 21.6 MiB · おすすめ
 
-通常はこの1本だけで使えます。ダウンロードした `flutto-0.9.0-setup.exe` を実行してください。
+インストーラーを実行するだけで、すぐに使えます。
 
 [↓ インストールせずに使う（単体版）](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.0/flutto-0.9.0.exe)　81.7 MiB
 

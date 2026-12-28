@@ -6,11 +6,13 @@
 
 Flutto is a tabbed file manager for Windows. Hover over a file or folder to see what's inside without leaving your current folder.
 
+[Website](https://flutto.shibukawa-pc.com/en/) · [User guide (Japanese)](https://flutto.shibukawa-pc.com/manual/)
+
 ## Download · Windows x64
 
 **[↓ Download the installer](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.0/flutto-0.9.0-setup.exe)**　0.9.0 · 21.6 MiB · Recommended
 
-For a standard installation, all you need is `flutto-0.9.0-setup.exe`. Download and run it to get started.
+Just run the installer to start using Flutto right away.
 
 [↓ Run without installing (standalone)](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.0/flutto-0.9.0.exe)　81.7 MiB
 
