@@ -2,36 +2,46 @@
 
 # Flutto Filer
 
-[日本語](README.md)　|　**English**
+[日本語](README.md)　|　**English**　·　[Website](https://flutto.shibukawa-pc.com/en/) · [User guide (Japanese)](https://flutto.shibukawa-pc.com/manual/) · [▶ 32-second demo (Japanese)](https://flutto.shibukawa-pc.com/en/#movie)
 
-Flutto is a free Windows file manager with multi-row tabs. Hover over a tab to browse its folders, preview a file and drag it to another tab.
+**Drag files from another tab without leaving your current folder.** Flutto is a free file manager for Windows x64 with multi-row tabs and hover previews.
 
-[Website](https://flutto.shibukawa-pc.com/en/) · [User guide (Japanese)](https://flutto.shibukawa-pc.com/manual/)
+**[↓ Download the installer](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.0/flutto-0.9.0-setup.exe)**　0.9.0 · 21.6 MiB · Recommended<br>
+[↓ Run without installing (standalone)](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.0/flutto-0.9.0.exe)　81.7 MiB
 
-## Download · Windows x64
-
-**[↓ Download the installer](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.0/flutto-0.9.0-setup.exe)**　0.9.0 · 21.6 MiB · Recommended
+<details>
+<summary>Installation and Windows warnings (unsigned installer)</summary>
 
 Just run the installer to start using Flutto right away.
-
-[↓ Run without installing (standalone)](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.0/flutto-0.9.0.exe)　81.7 MiB
 
 To keep your settings alongside the standalone app, create an empty file named `portable.txt` in the same folder as the executable before you first run it.
 
 Windows may show a warning because this release has no Authenticode publisher signature. See the [release notes and SHA-256 checksums](https://github.com/shibukawa-pc/Flutto/releases/tag/v0.9.0). Flutto verifies in-app updates with Minisign.
 
+</details>
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://flutto.shibukawa-pc.com/manual/preview/#hover-preview"><img src=".github/demo/hover.gif" width="100%" alt="Hovering over Alps.jpg reveals a mountain photo"></a><br><strong>Preview on hover</strong><br>Peek inside images, videos and ZIP archives.</td>
+<td width="50%" valign="top"><a href="https://flutto.shibukawa-pc.com/manual/transfer/#transfer-feedback"><img src=".github/demo/copy.gif" width="100%" alt="Files transferring from Pictures to Documents"></a><br><strong>Watch a transfer across tabs</strong><br>As files move or copy, the source tab drains and the destination fills.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://flutto.shibukawa-pc.com/manual/tabs/"><img src=".github/demo/tabs.gif" width="100%" alt="Expanding a group to reveal its tabs"></a><br><strong>Group related tabs</strong><br>Collapse a group to save space, then expand it when you need it.</td>
+<td width="50%" valign="top"><a href="https://flutto.shibukawa-pc.com/manual/profiles/#sharing"><img src=".github/demo/profiles.gif" width="100%" alt="A streaming profile hiding part of a folder path"></a><br><strong>Switch profiles before sharing</strong><br>Mask selected text, such as your username in a path, with a streaming profile.</td>
+</tr>
+</table>
+
+Masking does not cover image or document contents or other apps. The demos and linked guide are in Japanese.
+
+## Browse folders from a tab
+
+Hover over another tab to open its folder as a menu. Follow the subfolders and drag out the file you need.
+
+[![Browse folders from a tab](https://flutto.shibukawa-pc.com/tab-hover.png)](https://flutto.shibukawa-pc.com/manual/preview/#folder-hover)
+
+**Compare images.** Use the slider below the preview to browse images. Set the browsing direction separately for ordinary images and images in ZIP archives.
+
 [All releases](https://github.com/shibukawa-pc/Flutto/releases) · [Questions and bug reports](https://github.com/shibukawa-pc/Flutto/issues/new/choose) · [Report a vulnerability](SECURITY.md)
-
-## Using Flutto
-
-[![Browse a folder from a tab without switching tabs in Flutto Filer](https://flutto.shibukawa-pc.com/tab-hover.png)](https://flutto.shibukawa-pc.com/en/#movie)
-
-[▶ Watch the 32-second demo (Japanese audio)](https://flutto.shibukawa-pc.com/en/#movie)
-
-- **Browse folders.** Hover over a folder to explore subfolders in a pop-up menu. You can drag files from the menu to another tab.
-- **Compare images.** Use the slider below the preview to browse images. Set the browsing direction separately for ordinary images and images in ZIP archives.
-- **Track transfers.** As files are copied or moved, the water level falls in the source tab and rises in the destination tab.
-- **Share your screen.** Use a streaming profile to mask selected text in Flutto. Masking does not cover image or document contents or other apps.
 
 If you also use Arke, enable Windows folder integration in only one of the two apps.
 
