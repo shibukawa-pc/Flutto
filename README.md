@@ -4,7 +4,7 @@
 
 **日本語**　|　[English](README.en.md)
 
-Windows 向けのタブ型ファイルマネージャーです。フォルダやファイルにマウスを合わせると、今の場所を開いたまま中身を確認できます。
+Flutto（フルット）は、Windows 用の無料ファイラーです。別のタブにマウスを合わせると、今の場所を開いたままフォルダーの中をたどり、ファイルをプレビューして、そのままドラッグできます。
 
 [公式サイト](https://flutto.shibukawa-pc.com/) · [マニュアル](https://flutto.shibukawa-pc.com/manual/)
 
@@ -23,6 +23,10 @@ Windows の発行元署名がないため、実行時に警告が表示される
 [すべてのリリース](https://github.com/shibukawa-pc/Flutto/releases) · [質問・不具合報告](https://github.com/shibukawa-pc/Flutto/issues/new/choose) · [脆弱性の報告](SECURITY.md)
 
 ## 使い方
+
+[![Flutto Filerでタブにマウスを合わせ、別のフォルダーの中身を表示した画面](https://flutto.shibukawa-pc.com/tab-hover.png)](https://flutto.shibukawa-pc.com/#movie)
+
+[▶ 32秒の紹介動画を見る](https://flutto.shibukawa-pc.com/#movie)
 
 - **フォルダをたどる**　フォルダにポインターを合わせると、展開メニューから下の階層をたどれます。中のファイルを別のタブにドラッグすることもできます。
 - **画像を見比べる**　プレビュー下部のスライダーで画像を送れます。通常の画像と ZIP 内の画像で、送り方向を別々に設定できます。

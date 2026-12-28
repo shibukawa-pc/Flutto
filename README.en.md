@@ -4,7 +4,7 @@
 
 [日本語](README.md)　|　**English**
 
-Flutto is a tabbed file manager for Windows. Hover over a file or folder to see what's inside without leaving your current folder.
+Flutto is a free Windows file manager with multi-row tabs. Hover over a tab to browse its folders, preview a file and drag it to another tab.
 
 [Website](https://flutto.shibukawa-pc.com/en/) · [User guide (Japanese)](https://flutto.shibukawa-pc.com/manual/)
 
@@ -23,6 +23,10 @@ Windows may show a warning because this release has no Authenticode publisher si
 [All releases](https://github.com/shibukawa-pc/Flutto/releases) · [Questions and bug reports](https://github.com/shibukawa-pc/Flutto/issues/new/choose) · [Report a vulnerability](SECURITY.md)
 
 ## Using Flutto
+
+[![Browse a folder from a tab without switching tabs in Flutto Filer](https://flutto.shibukawa-pc.com/tab-hover.png)](https://flutto.shibukawa-pc.com/en/#movie)
+
+[▶ Watch the 32-second demo (Japanese audio)](https://flutto.shibukawa-pc.com/en/#movie)
 
 - **Browse folders.** Hover over a folder to explore subfolders in a pop-up menu. You can drag files from the menu to another tab.
 - **Compare images.** Use the slider below the preview to browse images. Set the browsing direction separately for ordinary images and images in ZIP archives.
