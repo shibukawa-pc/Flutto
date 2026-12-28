@@ -1,6 +1,6 @@
 # Flutto Filer のセキュリティ報告 / Security policy
 
-Flutto の脆弱性は [GitHub の非公開報告フォーム](https://github.com/shibukawa-pc/Flutto/security/advisories/new)から開発者にお知らせください。フォームが利用できない場合も、公開の Issue やプルリクエストに詳細を書かず、このページに窓口が案内されるまでお待ちください。
+Flutto の脆弱性を報告する場合は、このリポジトリの「Security」→「Advisories」で「Report a vulnerability」を選んでください。ボタンが表示されない場合は、[質問フォーム](https://github.com/shibukawa-pc/Flutto/issues/new?template=question.yml)で「非公開の連絡先を希望」とだけお知らせください。Issue やプルリクエストに脆弱性の詳細を書かないでください。
 
 Flutto と Windows のバージョン、影響、架空のデータで再現する手順をお知らせください。パスワード、秘密鍵、個人情報、プロファイルのバックアップは添付しないでください。
 
@@ -8,7 +8,7 @@ Flutto と Windows のバージョン、影響、架空のデータで再現す�
 
 ## Reporting a vulnerability
 
-Use the [private reporting form](https://github.com/shibukawa-pc/Flutto/security/advisories/new) for Flutto vulnerabilities. If it is unavailable, keep the details private until a channel is listed here. Do not disclose them in issues or pull requests.
+To report a vulnerability in Flutto, go to Security → Advisories and select “Report a vulnerability”. If the button is missing, use the [question form](https://github.com/shibukawa-pc/Flutto/issues/new?template=question.yml) to request a private contact channel. Do not include vulnerability details in issues or pull requests.
 
 Include your Flutto and Windows versions, the impact and minimal steps with sample data. Omit credentials, private keys, personal information and profile backups.
 
