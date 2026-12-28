@@ -15,13 +15,13 @@ Windows 向けのタブ型ファイルマネージャーです。フォルダや
 
 ## Windows x64 版の入手方法
 
-初回リリースを準備中です。配布開始後は、リリース一覧から用途に合うファイルを選んでください。
+**[Flutto Filer 0.9.0 をインストールする](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.0/flutto-0.9.0-setup.exe)**
 
-| 用途 | ファイル |
-| --- | --- |
-| 通常のインストール | `flutto-<version>-setup.exe` |
-| 単体で起動 | `flutto-<version>.exe` |
-| 同じ版のソースコード | `flutto-<version>-source.zip`（[ビルド手順](BUILD-FLUTTO.md)） |
+0.9.0 は Flutto Filer の初回公開版です。通常は上のインストーラーだけで使えます。インストールせずに試す場合は [単体版](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.0/flutto-0.9.0.exe) を選んでください。
+
+この版には Windows の発行元署名が付いていないため、実行時に警告が表示される場合があります。[リリースページ](https://github.com/shibukawa-pc/Flutto/releases/tag/v0.9.0)で配布元と SHA-256 を確認できます。アプリ内の更新時には Minisign 署名を検証します。
+
+本体のソースコードは [flutto-0.9.0-source.zip](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.0/flutto-0.9.0-source.zip) に収録しています。GitHub が自動生成する「Source code」には配布用の文書などだけが含まれます。[ビルド手順](BUILD-FLUTTO.md)
 
 ポータブルモードで使う場合は、初回起動前に実行ファイルと同じフォルダに空の `portable.txt` を作成してください。Arke と併用する場合、Windows のフォルダを開く連携はどちらか一方で有効にしてください。
 
