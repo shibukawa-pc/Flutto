@@ -6,17 +6,18 @@
 
 **Drag files from another tab without leaving your current folder.** Flutto is a free file manager for Windows x64 with multi-row tabs and hover previews.
 
-**[↓ Download the installer](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.0/flutto-0.9.0-setup.exe)**　0.9.0 · 21.6 MiB · Recommended<br>
-[↓ Run without installing (standalone)](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.0/flutto-0.9.0.exe)　81.7 MiB
+**[↓ Download the installer](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.1/flutto-0.9.1-setup.exe)**　0.9.1 · 21.7 MiB · Recommended<br>
+[↓ Portable ZIP](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.1/flutto-0.9.1-portable.zip)　29.5 MiB<br>
+[↓ Run without installing (standalone)](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.1/flutto-0.9.1.exe)　82.5 MiB
 
 <details>
 <summary>Installation and Windows warnings (unsigned installer)</summary>
 
 Just run the installer to start using Flutto right away.
 
-To keep your settings alongside the standalone app, create an empty file named `portable.txt` in the same folder as the executable before you first run it.
+Extract the entire portable ZIP and run flutto.exe. Keep the data folder when updating.
 
-Windows may show a warning because this release has no Authenticode publisher signature. See the [release notes and SHA-256 checksums](https://github.com/shibukawa-pc/Flutto/releases/tag/v0.9.0). Flutto verifies in-app updates with Minisign.
+Windows may show a warning because this release has no Authenticode publisher signature. See the [release notes and SHA-256 checksums](https://github.com/shibukawa-pc/Flutto/releases/tag/v0.9.1). Flutto verifies in-app updates with Minisign.
 
 </details>
 
@@ -47,7 +48,7 @@ If you also use Arke, enable Windows folder integration in only one of the two a
 
 ## Source code
 
-Download [flutto-0.9.0-source.zip](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.0/flutto-0.9.0-source.zip) for the application source. GitHub's automatic “Source code” archives contain only the distribution repository, including its documentation. See the [build instructions](BUILD-FLUTTO.md).
+Download [flutto-0.9.1-source.zip](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.1/flutto-0.9.1-source.zip) for the application source. GitHub's automatic “Source code” archives contain only the distribution repository, including its documentation. See the [build instructions](BUILD-FLUTTO.md).
 
 ## Support
 
