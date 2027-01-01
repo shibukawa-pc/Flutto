@@ -2,6 +2,50 @@
 
 [公式サイト](https://flutto.shibukawa-pc.com/) · [マニュアル](https://flutto.shibukawa-pc.com/manual/) · [Website](https://flutto.shibukawa-pc.com/en/) · [User guide (Japanese)](https://flutto.shibukawa-pc.com/manual/)
 
+## [0.9.2](https://github.com/shibukawa-pc/Flutto/releases/tag/v0.9.2)
+
+### 日本語
+
+フォルダーを一覧で展開し、複数のプレビューを固定したままファイルを見比べられるようになりました。
+
+#### 新機能
+
+- 詳細表示でフォルダーを開き、親と子を同じ一覧で操作できるようになりました。親子を一緒に選んだ場合のコピー、移動、削除の重複を防ぎます。
+- フォルダーごとに拡張子、縮小表示、行間などを指定できます。マウスオーバーで開く一覧にも、開いた先の拡張子や縮小表示の設定を反映します。
+- プレビューを標準で4枚まで固定でき、固定したまま別のファイルを確認できます。動画は2枚まで音声付きで同時再生できます。ウィンドウごとの色分けにも対応しました。
+#### 改善
+
+- コピーと移動で、転送先に直接書き込むように変更しました。転送後の検証はドライブをまたぐ移動にも使えます。中止後に停止を確認できないときは「ファイル操作」の履歴に警告を表示し、結果が判明すると更新します。再実行前に転送先をご確認ください。
+- プロファイルの書き出しで「バックアップ」と「別PCへの移行」を選べます。復元前にパスの変換や重複を確認できます。新しい形式のフォルダー別設定を復元するには対応版が必要です。
+- 設定の読み込みや保存に失敗したときの保護と通知を改善しました。ネットワーク上の一覧や画像プレビューの処理負荷も軽減しました。
+
+#### 不具合修正
+
+- 復元したタブやツリーの中で名前を変更するときの不具合を修正しました。拡張子を隠しているファイルは元の拡張子を維持します。
+- プロファイルの複製や新規復元で、履歴の記録をオフにした設定を引き継ぐようにしました。保存済みの検索フィルターは、置き換える前後の件数を確認できます。
+- ごみ箱で選んだ表示形式を次に開いたときも維持します。
+
+### English
+
+Expand folders in the file list and compare pinned previews while you browse.
+
+#### New features
+
+- Expand folders in Details view. Selecting a folder and its children together no longer processes the same items twice during copy, move or delete.
+- Set file extensions, thumbnails and row spacing per folder. Hover menus respect the destination folder’s extension and thumbnail settings.
+- Pin up to four previews and keep browsing. Two videos can play with sound at once. You can also assign a color to each window.
+#### Improvements
+
+- Copies and moves write directly to the destination. Verification also covers moves across drives. If a cancellation cannot be confirmed, File Operations shows a warning and updates the entry when the result arrives. Check the destination before retrying.
+- Choose a full backup or a transfer to another PC when exporting a profile. Review path changes and duplicates before restoring. Restoring the new folder settings format requires a compatible version.
+- Improved safeguards and notifications for settings read and write errors. Reduced overhead when browsing network folders and previewing images.
+
+#### Fixes
+
+- Fixed renaming in restored tabs and expanded folders. Renaming a file with a hidden extension keeps the extension.
+- New and duplicated profiles retain disabled history settings. Check the number of saved search filters before and after a replacement.
+- The Recycle Bin remembers its view mode.
+
 ## [0.9.1](https://github.com/shibukawa-pc/Flutto/releases/tag/v0.9.1)
 
 ### 日本語

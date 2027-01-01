@@ -6,9 +6,9 @@
 
 **今のフォルダーを開いたまま、別のタブからファイルを取り出せます。** Flutto（フルット）は、マウスで軽快に操作できる Windows x64 用の無料ファイラーです。
 
-**[↓ インストーラー版をダウンロード](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.1/flutto-0.9.1-setup.exe)**　0.9.1 · 21.7 MiB · おすすめ<br>
-[↓ ポータブル版（ZIP）](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.1/flutto-0.9.1-portable.zip)　29.5 MiB<br>
-[↓ インストールせずに使う（単体版）](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.1/flutto-0.9.1.exe)　82.5 MiB
+**[↓ インストーラー版をダウンロード](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.2/flutto-0.9.2-setup.exe)**　0.9.2 · 22.1 MiB · おすすめ<br>
+[↓ ポータブル版（ZIP）](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.2/flutto-0.9.2-portable.zip)　30.0 MiB<br>
+[↓ インストールせずに使う（単体版）](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.2/flutto-0.9.2.exe)　83.6 MiB
 
 <details>
 <summary>インストール方法とWindowsの警告について（発行元署名なし）</summary>
@@ -17,7 +17,7 @@
 
 ポータブル版はZIPをすべて展開し、フォルダー内の flutto.exe を起動してください。更新時は設定が入った data フォルダーを残してください。
 
-Windows の発行元署名がないため、実行時に警告が表示される場合があります。[配布ファイルの SHA-256 と更新内容](https://github.com/shibukawa-pc/Flutto/releases/tag/v0.9.1)を確認できます。アプリ内更新では Minisign 署名を検証します。
+Windows の発行元署名がないため、実行時に警告が表示される場合があります。[配布ファイルの SHA-256 と更新内容](https://github.com/shibukawa-pc/Flutto/releases/tag/v0.9.2)を確認できます。アプリ内更新では Minisign 署名を検証します。
 
 </details>
 
@@ -48,7 +48,7 @@ Arke と併用する場合、Windows でフォルダを開く連携はどちら�
 
 ## ソースコード
 
-本体のソースコードは [flutto-0.9.1-source.zip](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.1/flutto-0.9.1-source.zip) に収録しています。GitHub が自動生成する「Source code」には配布用の文書などだけが含まれます。[ビルド手順](BUILD-FLUTTO.md)
+本体のソースコードは [flutto-0.9.2-source.zip](https://github.com/shibukawa-pc/Flutto/releases/download/v0.9.2/flutto-0.9.2-source.zip) に収録しています。GitHub が自動生成する「Source code」には配布用の文書などだけが含まれます。[ビルド手順](BUILD-FLUTTO.md)
 
 ## お問い合わせ
 
