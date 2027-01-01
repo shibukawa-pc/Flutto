@@ -2,7 +2,7 @@
 
 # Flutto Filer
 
-[日本語](README.md)　|　**English**　·　[Website](https://flutto.shibukawa-pc.com/en/) · [User guide (Japanese)](https://flutto.shibukawa-pc.com/manual/) · [▶ 32-second demo (Japanese)](https://flutto.shibukawa-pc.com/en/#movie)
+[日本語](README.md)　|　**English**　·　[Website](https://flutto.shibukawa-pc.com/en/) · [Development and roadmap](https://flutto.shibukawa-pc.com/en/development/) · [User guide (Japanese)](https://flutto.shibukawa-pc.com/manual/) · [▶ 32-second demo (Japanese)](https://flutto.shibukawa-pc.com/en/#movie)
 
 **Drag files from another tab without leaving your current folder.** Flutto is a free file manager for Windows x64 with multi-row tabs and hover previews.
 
@@ -38,7 +38,7 @@ Masking does not cover image or document contents or other apps. The demos and l
 
 Hover over another tab to open its folder as a menu. Follow the subfolders and drag out the file you need.
 
-[![Browse folders from a tab](https://flutto.shibukawa-pc.com/tab-hover.png)](https://flutto.shibukawa-pc.com/manual/preview/#folder-hover)
+[![Browsing the Drafts folder from the StudioFiles tab while Artwork stays open](https://flutto.shibukawa-pc.com/media/en-tab-hover.png)](https://flutto.shibukawa-pc.com/manual/preview/#folder-hover)
 
 **Compare images.** Use the slider below the preview to browse images. Set the browsing direction separately for ordinary images and images in ZIP archives.
 

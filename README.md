@@ -2,7 +2,7 @@
 
 # Flutto Filer
 
-**日本語**　|　[English](README.en.md)　·　[公式サイト](https://flutto.shibukawa-pc.com/) · [マニュアル](https://flutto.shibukawa-pc.com/manual/) · [▶ 32秒の紹介動画](https://flutto.shibukawa-pc.com/#movie)
+**日本語**　|　[English](README.en.md)　·　[公式サイト](https://flutto.shibukawa-pc.com/) · [開発方針・ロードマップ](https://flutto.shibukawa-pc.com/development/) · [マニュアル](https://flutto.shibukawa-pc.com/manual/) · [▶ 32秒の紹介動画](https://flutto.shibukawa-pc.com/#movie)
 
 **今のフォルダーを開いたまま、別のタブからファイルを取り出せます。** Flutto（フルット）は、マウスで軽快に操作できる Windows x64 用の無料ファイラーです。
 
